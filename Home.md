@@ -1,2 +1,2 @@
-Audacity for cutting audio
-//Avidemux for cutting video
+# Audacity for cutting audio
+# Avidemux for cutting video
